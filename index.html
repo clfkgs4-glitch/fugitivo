@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>FugitivoTV</title>
+    <link rel="icon" type="image/png" href="img/logofugi.png"> <!-- logo do site -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loading-screen"> 
+<div class="wheel-and-hamster"> 
+<div class="wheel"></div> 
+<div class="hamster"> 
+<div class="hamster__body">
+ <div class="hamster__head"> 
+<div class="hamster__ear">
+</div> <div class="hamster__eye">
+</div> <div class="hamster__nose">
+</div> </div>
+<div class="hamster__limb hamster__limb--fr"></div>
+<div class="hamster__limb hamster__limb--fl"></div>
+<div class="hamster__limb hamster__limb--br"></div>
+<div class="hamster__limb hamster__limb--bl"></div>
+<div class="hamster__tail"></div>
+</div>
+</div> 
+<div class="spoke"></div>
+</div> 
+</div>
+
+<!-- Notificação -->
+<div id="raid-notification-container"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h1>FugitivoTV</h1>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="patrocinadores.html">Patrocinadores</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Streamer Oficial FugitivoTV</h2>
+    <p id="status">🔴 Offline</p>
+
+    <!-- SOCIALS -->
+    <div class="socials">
+        <a href="https://twitch.tv/fugitivotv" target="_blank">Twitch</a>
+        <a href="https://kick.com/fugitivotv" target="_blank">Kick</a>
+        <a href="https://www.youtube.com/@Fugitivo_br" target="_blank">YouTube</a>
+        <a href="https://x.com/Fugitivo_br" target="_blank">X</a>
+        <a href="https://www.tiktok.com/@fugitivobr" target="_blank">TikTok</a>
+        <a href="https://www.instagram.com/fugitivobr/" target="_blank">Instagram</a>
+        <a href="https://discord.com/invite/fugitivotv" target="_blank">Discord</a>
+    </div>
+</section>
+
+<!-- LIVES -->
+<section class="lives">
+    <div class="live-card">
+        <h3>Twitch</h3>
+        <iframe
+            src="https://player.twitch.tv/?channel=fugitivotv&parent=localhost"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+    </div>
+    <div class="live-card">
+        <h3>Kick</h3>
+        <iframe
+            src="https://kick.com/fugitivotv"
+            frameborder="0"
+            scrolling="no"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+<!-- SUB GOAL -->
+<section class="subgoal">
+    <h2>Meta de Subs</h2>
+<div class="bar">
+    <div class="progress" id="subProgress"></div>
+</div>
+<p id="subText">0 / 450 Subs</p>
+</section>
+
+<!-- FOLLOWERS -->
+<section class="followers">
+    <p id="followers">👥 Followers: --</p>
+</section>
+
+<!-- CATARSE -->
+<section class="catarse">
+    <h2>Catarse</h2>
+    <img src="img/banner_catarse.png" alt="Banner Catarse" class="catarse-banner">
+    <p>Apoia o FugitivoTV e ajuda a melhorar streams, conteúdo e projetos futuros.</p>
+    <a class="btn" href="https://www.catarse.me/fugitivotv" target="_blank">Apoiar no Catarse</a>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
